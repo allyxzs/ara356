@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="420" viewBox="0 0 760 420">
+  <rect width="760" height="420" fill="#0d1117"/>
+  <text x="380" y="34" fill="#e6edf3" font-family="monospace" font-size="20" font-weight="bold" text-anchor="middle">Independência, axiomatizada</text>
+  <text x="225" y="62" fill="#8b949e" font-family="monospace" font-size="14" text-anchor="middle">K4: árvore geradora máxima (ganancioso)</text>
+  <line x1="225" y1="95" x2="360" y2="230" stroke="#30363d" stroke-width="2" stroke-dasharray="6 5"/>
+  <line x1="225" y1="95" x2="225" y2="365" stroke="#30363d" stroke-width="2" stroke-dasharray="6 5"/>
+  <line x1="90" y1="230" x2="360" y2="230" stroke="#30363d" stroke-width="2" stroke-dasharray="6 5"/>
+  <line x1="225" y1="95" x2="90" y2="230" stroke="#3fb950" stroke-width="4"/>
+  <line x1="90" y1="230" x2="225" y2="365" stroke="#3fb950" stroke-width="4"/>
+  <line x1="360" y1="230" x2="225" y2="365" stroke="#3fb950" stroke-width="4"/>
+  <text x="157" y="156" fill="#3fb950" font-family="monospace" font-size="15" font-weight="bold" text-anchor="middle">5</text>
+  <text x="292" y="156" fill="#8b949e" font-family="monospace" font-size="15" font-weight="bold" text-anchor="middle">1</text>
+  <text x="225" y="224" fill="#8b949e" font-family="monospace" font-size="15" font-weight="bold" text-anchor="middle">4</text>
+  <text x="225" y="224" fill="#8b949e" font-family="monospace" font-size="15" font-weight="bold" text-anchor="middle">2</text>
+  <text x="157" y="291" fill="#3fb950" font-family="monospace" font-size="15" font-weight="bold" text-anchor="middle">6</text>
+  <text x="292" y="291" fill="#3fb950" font-family="monospace" font-size="15" font-weight="bold" text-anchor="middle">3</text>
+  <circle cx="225" cy="95" r="17" fill="#161b22" stroke="#58a6ff" stroke-width="3"/>
+  <text x="225" y="101" fill="#e6edf3" font-family="monospace" font-size="16" font-weight="bold" text-anchor="middle">0</text>
+  <circle cx="90" cy="230" r="17" fill="#161b22" stroke="#58a6ff" stroke-width="3"/>
+  <text x="90" y="236" fill="#e6edf3" font-family="monospace" font-size="16" font-weight="bold" text-anchor="middle">1</text>
+  <circle cx="360" cy="230" r="17" fill="#161b22" stroke="#58a6ff" stroke-width="3"/>
+  <text x="360" y="236" fill="#e6edf3" font-family="monospace" font-size="16" font-weight="bold" text-anchor="middle">2</text>
+  <circle cx="225" cy="365" r="17" fill="#161b22" stroke="#58a6ff" font-family="monospace" font-size="16" font-weight="bold" text-anchor="middle">3</text>
+  <rect x="450" y="80" width="280" height="112" rx="10" fill="#161b22" stroke="#58a6ff" stroke-width="2"/>
+  <text x="466" y="108" fill="#e6edf3" font-family="monospace" font-size="15" font-weight="bold">Tutte de K4</text>
+  <text x="466" y="132" fill="#8b949e" font-family="monospace" font-size="13">T(x,y) = x^3 + 3x^2 + 2x + 4xy</text>
+  <text x="466" y="152" fill="#8b949e" font-family="monospace" font-size="13">       + 2y + 3y^2 + y^3</text>
+  <text x="466" y="176" fill="#8b949e" font-family="monospace" font-size="13">T(1,1) = 16 árvores · T(2,2) = 64</text>
+  <rect x="450" y="208" width="280" height="86" rx="10" fill="#161b22" stroke="#3fb950" stroke-width="2"/>
+  <text x="466" y="236" fill="#e6edf3" font-family="monospace" font-size="15" font-weight="bold">Bases de K4</text>
+  <text x="466" y="262" fill="#8b949e" font-family="monospace" font-size="13">16 bases, todas de tamanho 3</text>
+  <text x="466" y="284" fill="#8b949e" font-family="monospace" font-size="13">ganancioso: peso 14 (ótimo)</text>
+  <rect x="450" y="310" width="280" height="64" rx="10" fill="#161b22" stroke="#d29922" stroke-width="2"/>
+  <text x="466" y="338" fill="#e6edf3" font-family="monospace" font-size="15" font-weight="bold">Fano x não-Fano</text>
+  <text x="466" y="362" fill="#8b949e" font-family="monospace" font-size="13">bases: 28 (GF(2)) x 29 (GF(3))</text>
+  <text x="466" y="362" fill="#8b949e" font-family="monospace" font-size="13">bases: 28 (GF(2)) x 29 (GF(3))</text>
+  <text x="380" y="408" fill="#8b949e" font-family="monospace" font-size="13" text-anchor="middle">ARA 356 — Teoria de Matroides em Vala</text>
+</svg>

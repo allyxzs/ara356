@@ -20,7 +20,8 @@
   <text x="90" y="236" fill="#e6edf3" font-family="monospace" font-size="16" font-weight="bold" text-anchor="middle">1</text>
   <circle cx="360" cy="230" r="17" fill="#161b22" stroke="#58a6ff" stroke-width="3"/>
   <text x="360" y="236" fill="#e6edf3" font-family="monospace" font-size="16" font-weight="bold" text-anchor="middle">2</text>
-  <circle cx="225" cy="365" r="17" fill="#161b22" stroke="#58a6ff" font-family="monospace" font-size="16" font-weight="bold" text-anchor="middle">3</text>
+  <circle cx="225" cy="365" r="17" fill="#161b22" stroke="#58a6ff" stroke-width="3"/>
+  <text x="225" y="371" fill="#e6edf3" font-family="monospace" font-size="16" font-weight="bold" text-anchor="middle">3</text>
   <rect x="450" y="80" width="280" height="112" rx="10" fill="#161b22" stroke="#58a6ff" stroke-width="2"/>
   <text x="466" y="108" fill="#e6edf3" font-family="monospace" font-size="15" font-weight="bold">Tutte de K4</text>
   <text x="466" y="132" fill="#8b949e" font-family="monospace" font-size="13">T(x,y) = x^3 + 3x^2 + 2x + 4xy</text>
@@ -32,7 +33,6 @@
   <text x="466" y="284" fill="#8b949e" font-family="monospace" font-size="13">ganancioso: peso 14 (ótimo)</text>
   <rect x="450" y="310" width="280" height="64" rx="10" fill="#161b22" stroke="#d29922" stroke-width="2"/>
   <text x="466" y="338" fill="#e6edf3" font-family="monospace" font-size="15" font-weight="bold">Fano x não-Fano</text>
-  <text x="466" y="362" fill="#8b949e" font-family="monospace" font-size="13">bases: 28 (GF(2)) x 29 (GF(3))</text>
   <text x="466" y="362" fill="#8b949e" font-family="monospace" font-size="13">bases: 28 (GF(2)) x 29 (GF(3))</text>
   <text x="380" y="408" fill="#8b949e" font-family="monospace" font-size="13" text-anchor="middle">ARA 356 — Teoria de Matroides em Vala</text>
 </svg>

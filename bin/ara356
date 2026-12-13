@@ -1,0 +1,17 @@
+#!/bin/sh
+# Lançador do ARA 356 — Teoria de Matroides em Vala.
+# Compila na primeira execução (tools/build.sh) e reutiliza
+# build/ara356 enquanto as fontes não mudarem.
+DIR=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+BIN="$DIR/build/ara356"
+PRECISA=0
+[ -x "$BIN" ] || PRECISA=1
+if [ "$PRECISA" -eq 0 ]; then
+  for fonte in "$DIR"/src/*.vala; do
+    if [ "$fonte" -nt "$BIN" ]; then PRECISA=1; break; fi
+  done
+fi
+if [ "$PRECISA" -eq 1 ]; then
+  sh "$DIR/tools/build.sh" app || exit 1
+fi
+exec "$BIN" "$@"

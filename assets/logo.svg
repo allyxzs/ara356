@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="360" viewBox="0 0 360 360">
+  <rect width="360" height="360" rx="48" fill="#0d1117"/>
+  <rect x="10" y="10" width="340" height="340" rx="42" fill="none" stroke="#58a6ff" stroke-width="3"/>
+  <line x1="180" y1="60" x2="80" y2="180" stroke="#3fb950" stroke-width="5"/>
+  <line x1="180" y1="60" x2="280" y2="180" stroke="#30363d" stroke-width="3" stroke-dasharray="7 6"/>
+  <line x1="180" y1="60" x2="180" y2="290" stroke="#30363d" stroke-width="3" stroke-dasharray="7 6"/>
+  <line x1="80" y1="180" x2="280" y2="180" stroke="#30363d" stroke-width="3" stroke-dasharray="7 6"/>
+  <line x1="80" y1="180" x2="180" y2="290" stroke="#3fb950" stroke-width="5"/>
+  <line x1="280" y1="180" x2="180" y2="290" stroke="#3fb950" stroke-width="5"/>
+  <circle cx="180" cy="60" r="16" fill="#161b22" stroke="#58a6ff" stroke-width="3"/>
+  <circle cx="80" cy="180" r="16" fill="#161b22" stroke="#58a6ff" stroke-width="3"/>
+  <circle cx="280" cy="180" r="16" fill="#161b22" stroke="#58a6ff" stroke-width="3"/>
+  <text x="180" y="338" fill="#e6edf3" font-family="monospace" font-size="34" font-weight="bold" text-anchor="middle">ARA 356</text>
+</svg>
